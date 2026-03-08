@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "443644745220",
+    "firebase_url": "https://actual-game-with-log-in-default-rtdb.firebaseio.com",
+    "project_id": "actual-game-with-log-in",
+    "storage_bucket": "actual-game-with-log-in.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443644745220:android:06af2b5f4abb0162b2c751",
+        "android_client_info": {
+          "package_name": "com.Game2.Official_Game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6LicGtu5ouz2--bn-rz8FY7-ftWfKETM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
